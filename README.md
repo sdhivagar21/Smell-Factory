@@ -4,7 +4,7 @@ The Smell Factory perfume store website, in the Arzi Perfumes design with Adil Q
 
 ## View it
 
-Double-click `index.html`. The whole website is inside that one file, so it opens straight in your browser.
+Open https://smell-factory.netlify.app — or any host serving this folder. The site is `index.html` plus the `assets/` folder (code split per page, fonts, logo), so it needs to be served by a web host; double-clicking `index.html` won't start it.
 
 ## Put it online with GitHub Pages
 
@@ -30,4 +30,4 @@ This page is built from the full store project (Node.js server, admin panel, dat
 
 ## Updating
 
-Replace `index.html` with a new build (`storefront/dist/index.html` from the store project, after `npm run build`), then commit and push.
+Replace `index.html`, `_headers` and the `assets/` folder with a new build (everything in `storefront/dist/` from the store project after `npm run build`, except `csp.txt`), then commit and push.

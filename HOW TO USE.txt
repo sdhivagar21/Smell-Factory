@@ -1,16 +1,18 @@
 SMELL FACTORY WEBSITE
 =====================
 
-TO VIEW IT
-  Double-click  index.html  (opens in Chrome / Edge / Firefox).
-  An internet connection is needed for product photos.
+LIVE SITE
+  https://smell-factory.netlify.app
 
-TO PUT IT ONLINE
-  GitHub Pages: Settings -> Pages -> Deploy from a branch -> main, / (root).
-  Netlify:  go to https://app.netlify.com/drop and drag this folder onto the page.
-  Other hosting (cPanel, Hostinger...): upload index.html.
+WHAT'S HERE
+  index.html, _headers and the assets/ folder: the whole shop. It must be
+  served by a web host (Netlify, GitHub Pages, cPanel...). Double-clicking
+  index.html won't start it.
 
-Everything (design, scripts, fonts, logo) is inside index.html, so it is
-the only file you need. On its own it shows the catalogue built into the
-page and takes orders on WhatsApp. Live prices from the admin panel and
-online payment need the store server (the full smellfactory-store project).
+TO UPDATE
+  In the store project run  npm run build , then copy everything from
+  storefront/dist/ (except csp.txt) over these files and push.
+
+On its own here, the shop shows the catalogue built into the page and takes
+orders on WhatsApp. Live prices from the admin panel and online payment need
+the store server (the full smellfactory-store project).
