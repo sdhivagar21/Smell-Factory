@@ -15,7 +15,7 @@ Double-click `index.html`. The whole website is inside that one file, so it open
 ## What's inside
 
 - **Home page:** offer banner, Build Your Bundle, Best Sellers, Collections (Best Sellers, Recreations, SF Blends, Gift Sets), a second offer banner, Shop by Occasion, reels, Why Trust Us.
-- **Offers:** Buy 2 Get 1 Free on 50 ml and 100 ml perfumes, and any 4 × 20 ml for ₹1,199. Both are on the **Build Your Bundle** page, and the bag shows the free bottle.
+- **Offers:** Buy 2 Get 1 Free on 50 ml and 100 ml perfumes, and any 4 × 30 ml for ₹1,199. Both are on the **Build Your Bundle** page, and the bag shows the free bottle.
 - **On phones:** a tab bar with Home, Best Sellers, Buy 2 Get 1, Recreations and Cart.
 - **Product page:** 1 / 2 / 3 bottle choices that show the free bottle, Add to cart and Buy it now.
 - Product photos load from Cloudinary.
